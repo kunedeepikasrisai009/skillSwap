@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== Navigation Bar ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">SS</div>
+        SkillSwap
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="explore.html">Explore Skills</a></li>
+        <li><a href="matches.html">Matches</a></li>
+        <li><a href="requests.html">Requests</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="profile.html" id="nav-profile" class="btn btn-outline">Profile</a>
+        <button id="nav-logout" class="btn btn-outline" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Dashboard Page ===== -->
+  <section class="dashboard-page">
+    <div class="container">
+
+      <!-- Welcome -->
+      <div class="dashboard-welcome">
+        <h1>Welcome back, <span id="dashboard-welcome-name">Student</span>!</h1>
+        <p>Here is your SkillSwap summary. Keep teaching and learning!</p>
+      </div>
+
+      <!-- Dashboard Cards Grid -->
+      <div class="dashboard-grid">
+
+        <!-- Card: My Profile -->
+        <div class="dashboard-card">
+          <h3>&#128100; My Profile</h3>
+          <p><strong>Name:</strong> <span id="dash-name"></span></p>
+          <p><strong>College:</strong> <span id="dash-college"></span></p>
+          <p><strong>About:</strong> <span id="dash-bio"></span></p>
+          <a href="profile.html" class="btn btn-outline" style="width: auto;">Edit Profile</a>
+        </div>
+
+        <!-- Card: Skills I Can Teach -->
+        <div class="dashboard-card">
+          <h3>&#127919; Skills I Can Teach</h3>
+          <div id="dash-teach-skills" class="skill-list"></div>
+          <a href="profile.html" class="btn btn-outline">Add Teach Skills</a>
+        </div>
+
+        <!-- Card: Skills I Want to Learn -->
+        <div class="dashboard-card">
+          <h3>&#128154; Skills I Want to Learn</h3>
+          <div id="dash-learn-skills" class="skill-list"></div>
+          <a href="profile.html" class="btn btn-outline">Add Learn Skills</a>
+        </div>
+
+        <!-- Card: Suggested Matches -->
+        <div class="dashboard-card">
+          <h3>&#128142; Suggested Matches</h3>
+          <div id="dash-matches"></div>
+          <a href="matches.html" class="btn btn-outline">View All Matches</a>
+        </div>
+
+        <!-- Card: My Requests -->
+        <div class="dashboard-card">
+          <h3>&#128218; My Requests</h3>
+          <div id="dash-requests"></div>
+          <a href="requests.html" class="btn btn-outline">Manage Requests</a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Shared JavaScript ===== -->
+  <script src="script.js"></script>
+</body>
+</html>

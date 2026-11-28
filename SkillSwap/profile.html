@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== Navigation Bar ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">SS</div>
+        SkillSwap
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="explore.html">Explore Skills</a></li>
+        <li><a href="matches.html">Matches</a></li>
+        <li><a href="requests.html">Requests</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="profile.html" id="nav-profile" class="btn btn-outline">Profile</a>
+        <button id="nav-logout" class="btn btn-outline" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Profile Page ===== -->
+  <section class="profile-page">
+    <div class="container">
+
+      <div class="profile-header">
+        <div class="avatar" id="profile-avatar">U</div>
+
+        <div class="profile-info">
+          <h1 id="profile-name">Student Name</h1>
+          <span class="college" id="profile-college">College</span>
+          <p class="profile-bio" id="profile-bio">No introduction yet.</p>
+        </div>
+
+        <a href="dashboard.html" class="btn btn-outline edit-btn">&#8592; Back to Dashboard</a>
+      </div>
+
+      <!-- Edit Bio Form -->
+      <div class="skills-section" style="margin-bottom: 30px;">
+        <h3>About Me</h3>
+        <form id="bio-form">
+          <div class="form-group">
+            <label for="bio-input">Short Introduction</label>
+            <input type="text" id="bio-input" placeholder="Tell us about yourself...">
+          </div>
+          <button type="submit" class="btn btn-primary" style="padding: 10px 20px; width: auto;">Save Introduction</button>
+        </form>
+      </div>
+
+      <!-- Skills I Can Teach -->
+      <div class="skills-section">
+        <h3><span>&#127919;</span> Skills I Can Teach</h3>
+        <div id="teach-skills-list"></div>
+        <form class="add-skill-form" id="add-teach-form">
+          <input type="text" id="new-teach-skill" placeholder="Add a skill you can teach..." required>
+          <button type="submit" class="btn btn-primary">Add</button>
+        </form>
+      </div>
+
+      <!-- Skills I Want to Learn -->
+      <div class="skills-section">
+        <h3><span>&#128154;</span> Skills I Want to Learn</h3>
+        <div id="learn-skills-list"></div>
+        <form class="add-skill-form" id="add-learn-form">
+          <input type="text" id="new-learn-skill" placeholder="Add a skill you want to learn..." required>
+          <button type="submit" class="btn btn-primary">Add</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Shared JavaScript ===== -->
+  <script src="script.js"></script>
+</body>
+</html>

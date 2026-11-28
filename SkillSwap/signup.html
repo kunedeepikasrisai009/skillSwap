@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== Navigation Bar ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">SS</div>
+        SkillSwap
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline">Already have an account? Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Sign Up Form ===== -->
+  <section class="form-page">
+    <div class="form-card">
+      <h2>Create Account</h2>
+      <p>Join SkillSwap and start exchanging skills with fellow students.</p>
+
+      <form id="signup-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@college.edu" required>
+        </div>
+
+        <div class="form-group">
+          <label for="college">College Name</label>
+          <input type="text" id="college" placeholder="Your college name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Create a password" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account</button>
+      </form>
+
+      <div class="form-footer">
+        Already have an account? <a href="login.html">Log in</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Shared JavaScript ===== -->
+  <script src="script.js"></script>
+</body>
+</html>

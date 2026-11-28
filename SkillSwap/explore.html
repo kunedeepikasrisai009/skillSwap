@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Skills - SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== Navigation Bar ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">SS</div>
+        SkillSwap
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="matches.html">Matches</a></li>
+        <li><a href="requests.html">Requests</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="profile.html" id="nav-profile" class="btn btn-outline">Profile</a>
+        <button id="nav-logout" class="btn btn-outline" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Explore Page ===== -->
+  <section class="explore-page">
+    <div class="container">
+      <h2 class="section-title" style="margin-bottom: 30px;">Explore Skills</h2>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <input type="text" id="explore-search" placeholder="Search skills or categories...">
+      </div>
+
+      <!-- Categories -->
+      <h3 style="margin-bottom: 20px; color: var(--text-dark);">Browse by Category</h3>
+      <div class="categories" id="category-list"></div>
+
+      <!-- Skill Results -->
+      <h3 style="margin-top: 30px; margin-bottom: 20px; color: var(--text-dark);">Available Skills</h3>
+      <div class="explore-results" id="explore-results"></div>
+
+    </div>
+  </section>
+
+  <!-- ===== Shared JavaScript ===== -->
+  <script src="script.js"></script>
+</body>
+</html>

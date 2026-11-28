@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suggested Matches - SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== Navigation Bar ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">SS</div>
+        SkillSwap
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="explore.html">Explore Skills</a></li>
+        <li><a href="requests.html">Requests</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="profile.html" id="nav-profile" class="btn btn-outline">Profile</a>
+        <button id="nav-logout" class="btn btn-outline" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Matches Page ===== -->
+  <section class="matches-page">
+    <div class="container">
+      <h2 class="section-title">Suggested Matches</h2>
+
+      <div class="matches-intro">
+        <p>Find students who want to learn what you teach — and teach what you want to learn.</p>
+      </div>
+
+      <div class="matches-list" id="matches-list">
+        <!-- Match cards are added here by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Shared JavaScript ===== -->
+  <script src="script.js"></script>
+</body>
+</html>

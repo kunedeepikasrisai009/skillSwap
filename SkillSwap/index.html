@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillSwap - Learn, Teach & Grow Together</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for icons (optional, used as fallback) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== Navigation Bar ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">SS</div>
+        SkillSwap
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Skills</a></li>
+        <li><a href="matches.html">Matches</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="mobile-menu-btn" aria-label="Menu">&#9776;</button>
+
+        <a href="login.html" id="nav-login" class="btn btn-outline">Login</a>
+        <a href="signup.html" id="nav-signup" class="btn btn-primary">Sign Up</a>
+
+        <a href="profile.html" id="nav-profile" class="btn btn-outline hidden">Profile</a>
+        <button id="nav-logout" class="btn btn-outline hidden" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Home Hero Section ===== -->
+  <section class="home-hero">
+    <div class="tagline">Don't just learn skills. Exchange them!</div>
+    <h1>SkillSwap<br><span style="color: var(--primary-purple);">Learn, Teach & Grow Together.</span></h1>
+    <p>Connect with students who want to teach what you want to learn, and learn what they want to teach — all for free.</p>
+
+    <div class="hero-buttons">
+      <a href="signup.html" class="btn btn-primary btn-large">Get Started</a>
+      <a href="explore.html" class="btn btn-outline btn-large">Explore Skills</a>
+    </div>
+  </section>
+
+  <!-- ===== How It Works Section ===== -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <p class="section-subtitle">Swap skills with fellow students in 3 simple steps.</p>
+
+      <div class="steps">
+        <!-- Step 1 -->
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Create Your Profile</h3>
+          <p>Sign up and add the skills you can teach and the skills you want to learn.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Find a Match</h3>
+          <p>We match you with students who want to learn what you teach — and teach what you want to learn.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Start Exchanging</h3>
+          <p>Send a request, connect, and start teaching each other for free.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Shared JavaScript ===== -->
+  <script src="script.js"></script>
+</body>
+</html>

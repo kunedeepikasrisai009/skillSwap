@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exchange Requests - SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== Navigation Bar ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">SS</div>
+        SkillSwap
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="matches.html">Matches</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="profile.html" id="nav-profile" class="btn btn-outline">Profile</a>
+        <button id="nav-logout" class="btn btn-outline" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Requests Page ===== -->
+  <section class="requests-page">
+    <div class="container">
+      <h2 class="section-title">Exchange Requests</h2>
+
+      <!-- Tabs -->
+      <div class="requests-tabs">
+        <button class="tab-btn active" data-tab="received">Received Requests</button>
+        <button class="tab-btn" data-tab="sent">Sent Requests</button>
+      </div>
+
+      <!-- Received Requests Panel -->
+      <div id="received-tab">
+        <h3 style="margin-bottom: 20px;">Requests You Received</h3>
+        <div class="requests-grid" id="received-requests-list">
+          <!-- Cards added by JavaScript -->
+        </div>
+      </div>
+
+      <!-- Sent Requests Panel -->
+      <div id="sent-tab" class="hidden">
+        <h3 style="margin-bottom: 20px;">Requests You Sent</h3>
+        <div class="requests-grid" id="sent-requests-list">
+          <!-- Cards added by JavaScript -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Shared JavaScript ===== -->
+  <script src="script.js"></script>
+</body>
+</html>
